@@ -1,0 +1,41 @@
+.navbar{
+    display: flex;
+    align-items: center;
+     box-shadow: 0px 20px 50px rgba(48, 47, 47, 0.1);
+}
+/* .details{
+    display: flex;
+    list-style-type: none;
+    width: 100%;
+    padding: 15px , 40px;
+    box-sizing: border-box;
+   
+} */
+
+.n_logo,.n_details,.n_action{
+    flex: 1;  /*  splits the navbar into 3 equal parts */
+    display: flex;
+    align-items: center;
+}
+.n_logo{
+    justify-content: flex-start; /** aligns the logo to the left */
+    font-size: 1.2rem;
+    font-weight: bold;
+    gap: 8px;
+}
+
+.n_details{
+    justify-content: center;  /** aligns the details to the center */
+    list-style: none;
+    gap: 25px; /* adds space between the list items */
+}
+.n_action{
+    justify-content: flex-end;
+    gap: 8px;
+}
+.n-btn{
+    background: none;
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+}
